@@ -1,0 +1,4 @@
+ref,amount,type
+TXN001,5000,cash-in
+TXN002,2000,bill-payment
+TXN003,10000,transfer
